@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# Django stuff
+*.pyc
+__pycache__/
+db.sqlite3
+*.log
+
+# VS Code / PyCharm etc.
+.vscode/
+.idea/
+*.swp
+
+# Migrations (якщо не хочеш їх комітити, але зазвичай комітять)
+# */migrations/*

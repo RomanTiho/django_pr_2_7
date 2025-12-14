@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Список книг</title>
+    <meta charset="utf-8">
+    <style>
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+        th { background: #f0f0f0; }
+    </style>
+</head>
+<body>
+    <h1>Список книг ({{ products.count }} шт.)</h1>
+    
+    <p><a href="{% url 'product_create' %}">Додати нову книгу</a> | 
+       <a href="{% url 'home' %}">На головну</a></p>
+    
+    {% if products %}
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Назва</th>
+            <th>Автор</th>
+            <th>Рік</th>
+            <th>Жанр</th>
+            <th>Ціна</th>
+            <th>Дії</th>
+        </tr>
+        {% for product in products %}
+        <tr>
+            <td>{{ product.id }}</td>
+            <td><a href="{% url 'product_detail' product.pk %}">{{ product.title }}</a></td>
+            <td>{{ product.author }}</td>
+            <td>{{ product.year }}</td>
+            <td>{{ product.genre }}</td>
+            <td>{{ product.price }} грн</td>
+            <td>
+                <a href="{% url 'product_update' product.pk %}">Редагувати</a> |
+                <a href="{% url 'product_delete' product.pk %}">Видалити</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+    {% else %}
+    <p>Немає книг у базі даних.</p>
+    <p><a href="{% url 'replenish' 5 %}">Додати 5 випадкових книг</a></p>
+    {% endif %}
+</body>
+</html>

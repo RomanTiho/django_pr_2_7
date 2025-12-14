@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head><title>{{ product.title }}</title><meta charset="utf-8"></head>
+<body>
+    <h1>{{ product.title }}</h1>
+    <p><strong>Автор:</strong> {{ product.author }}</p>
+    <p><strong>Рік:</strong> {{ product.year }}</p>
+    <p><strong>Жанр:</strong> {{ product.genre }}</p>
+    <p><strong>Ціна:</strong> {{ product.price }} грн</p>
+    
+    <p>
+        <a href="{% url 'product_update' product.pk %}">Редагувати</a> |
+        <a href="{% url 'product_delete' product.pk %}">Видалити</a> |
+        <a href="{% url 'product_list' %}">Назад до списку</a> |
+        <a href="{% url 'home' %}">На головну</a>
+    </p>
+</body>
+</html>

@@ -1,0 +1,112 @@
+[
+  {
+    "model": "books.product",
+    "pk": 1,
+    "fields": {
+      "title": "Мистецтво війни",
+      "author": "Сунь-цзи",
+      "year": -500,
+      "genre": "Стратегія",
+      "price": "299.99"
+    }
+  },
+  {
+    "model": "books.product",
+    "pk": 2,
+    "fields": {
+      "title": "1984",
+      "author": "Джордж Орвелл",
+      "year": 1949,
+      "genre": "Антиутопія",
+      "price": "349.50"
+    }
+  },
+  {
+    "model": "books.product",
+    "pk": 3,
+    "fields": {
+      "title": "Фундація",
+      "author": "Айзек Азімов",
+      "year": 1951,
+      "genre": "Наукова фантастика",
+      "price": "420.00"
+    }
+  },
+  {
+    "model": "books.product",
+    "pk": 4,
+    "fields": {
+      "title": "Гаррі Поттер і філософський камінь",
+      "author": "Дж. К. Ролінґ",
+      "year": 1997,
+      "genre": "Фентезі",
+      "price": "380.75"
+    }
+  },
+  {
+    "model": "books.product",
+    "pk": 5,
+    "fields": {
+      "title": "Майстер і Маргарита",
+      "author": "Михайло Булгаков",
+      "year": 1967,
+      "genre": "Містика",
+      "price": "315.00"
+    }
+  },
+  {
+    "model": "books.product",
+    "pk": 6,
+    "fields": {
+      "title": "Дюна",
+      "author": "Френк Герберт",
+      "year": 1965,
+      "genre": "Наукова фантастика",
+      "price": "450.25"
+    }
+  },
+  {
+    "model": "books.product",
+    "pk": 7,
+    "fields": {
+      "title": "Маленький принц",
+      "author": "Антуан де Сент-Екзюпері",
+      "year": 1943,
+      "genre": "Казка",
+      "price": "220.00"
+    }
+  },
+  {
+    "model": "books.product",
+    "pk": 8,
+    "fields": {
+      "title": "Кобзар",
+      "author": "Тарас Шевченко",
+      "year": 1840,
+      "genre": "Поезія",
+      "price": "280.50"
+    }
+  },
+  {
+    "model": "books.product",
+    "pk": 9,
+    "fields": {
+      "title": "Старий і море",
+      "author": "Ернест Гемінґвей",
+      "year": 1952,
+      "genre": "Новела",
+      "price": "310.00"
+    }
+  },
+  {
+    "model": "books.product",
+    "pk": 10,
+    "fields": {
+      "title": "Атлант розправив плечі",
+      "author": "Айн Ренд",
+      "year": 1957,
+      "genre": "Філософія",
+      "price": "680.00"
+    }
+  }
+]
